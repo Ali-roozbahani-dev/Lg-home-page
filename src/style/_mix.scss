@@ -1,0 +1,51 @@
+@mixin flex-center{
+  display: flex;
+  justify-content: center;
+  align-items: center;  
+}
+@mixin flex-between{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+}
+@mixin underline-hover{
+  text-decoration: none;
+  &:hover{
+    text-decoration: underline;
+  }
+}
+@mixin ul-with-title{
+  ul{margin-bottom: 18px;}
+  li{
+    font-size: 16px;
+    margin: 3.5px 0;
+    a{color: rgb(107, 107, 107);}    
+    &:first-child{
+      a{color: rgb(39, 39, 39);}      
+    }
+  }
+}
+@mixin ul-all-title{
+  ul{margin-bottom: 18px;}
+  li{
+    font-size: 16px;
+    margin: 15px 0;
+   a{ color: rgb(40, 40, 40) !important;}
+  }
+}
+@mixin ul-without-title{
+  ul{margin-bottom: 18px;}
+  li{
+    font-size: 16px;
+    margin: 5px 0;
+   a{color: rgb(107, 107, 107);}
+  }
+}
+@mixin btn-carosel-sm{
+        all: unset;
+        cursor: pointer;
+        width: 7px;
+        height: 7px;
+        border: 1px solid black;
+        border-radius: 50%;
+}

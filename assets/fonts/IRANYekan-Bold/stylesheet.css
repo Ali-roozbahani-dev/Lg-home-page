@@ -1,0 +1,12 @@
+@font-face {
+    font-family: 'IRANYekan';
+    src: url('IRANYekan-Bold.eot');
+    src: url('IRANYekan-Bold.eot?#iefix') format('embedded-opentype'),
+        url('IRANYekan-Bold.woff2') format('woff2'),
+        url('IRANYekan-Bold.woff') format('woff'),
+        url('IRANYekan-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
